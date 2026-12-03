@@ -1,0 +1,17 @@
+/build/
+/dist/
+/android/.gradle/
+/android/.kotlin/
+/android/**/build/
+/android/local.properties
+/android/.idea/
+*.jks
+*.keystore
+/*.lnk
+/explorer.psd
+*.apk
+*.aab
+*.p12
+*.pfx
+*.pem
+*.key
